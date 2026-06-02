@@ -8,7 +8,7 @@ Aplicación de escritorio en **Java + Swing** para simular sistemas de cargas el
 
 - Martínez Ugalde Cassiel
 - Asignatura: Mecánica y Electromagnetismo
-- Carrera: Ingeniería en Sistemas Computacionales
+- Carrera: Ingeniería en Inteligencia Artificial
 
 ---
 
